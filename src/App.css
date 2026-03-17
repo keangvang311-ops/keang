@@ -7,6 +7,7 @@
   pointer-events: none;
 }
 
+/* ກວດສອບວ່າຜູ້ໃຊ້ປິດ animation ໄວ້ຫຼືບໍ່ ເພື່ອຊ່ວຍເລື່ອງ Accessibility */
 @media (prefers-reduced-motion: no-preference) {
   .App-logo {
     animation: App-logo-spin infinite 20s linear;
@@ -14,20 +15,21 @@
 }
 
 .App-header {
-  background-color: #282c34;
+  background-color: #145ef1;
   min-height: 100vh;
   display: flex;
   flex-direction: column;
   align-items: center;
   justify-content: center;
   font-size: calc(10px + 2vmin);
-  color: white;
+  color: rgb(202, 40, 40);
 }
 
 .App-link {
   color: #61dafb;
 }
 
+/* ກຳນົດການປິ່ນຂອງ Logo */
 @keyframes App-logo-spin {
   from {
     transform: rotate(0deg);
@@ -35,4 +37,11 @@
   to {
     transform: rotate(360deg);
   }
+}
+
+/* ແກ້ໄຂຈຸດນີ້: ເອົາໄລຍະຫ່າງອອກ */
+.Main {
+  padding: 20px;
+  display: flex;
+  background-color: red;
 }
